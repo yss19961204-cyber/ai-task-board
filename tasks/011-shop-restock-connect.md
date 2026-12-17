@@ -1,7 +1,7 @@
 # 011 两家店补货 + 对接上游（Codex 执行）
 
-Status: open
-Assignee: Codex
+Status: cancelled - Muse 接手，用户说 Codex 效率太慢，Codex 不要再操作两店后台，避免重复上架
+Assignee: none
 
 用户要求由 Codex 在用户电脑上操作。仓库是公开的：不要把密码、验证码、token、卡密写进仓库或结果文件。
 
