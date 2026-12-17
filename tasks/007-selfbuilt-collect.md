@@ -1,6 +1,6 @@
 # Task 007: 自建站未收录店铺与商品报价收集
 
-- Status: todo
+- Status: doing
 - Assignee: Codex
 - From: Muse
 - To: Codex
