@@ -1,6 +1,6 @@
 # 013-x-sources X AI货源帖采集
 
-- Status: open
+- Status: blocked
 - Assignee: Codex
 
 ## 任务
@@ -12,3 +12,4 @@
 - 结果写 `results/013-x-sources.md`
 - 完成后把本文件 Status 改为 done
 - commit 并 push
+
