@@ -1,6 +1,6 @@
 # 012 全网找更上游货源供应商
 
-Status: open
+Status: doing
 Assignee: WorkBuddy
 
 ## 背景
